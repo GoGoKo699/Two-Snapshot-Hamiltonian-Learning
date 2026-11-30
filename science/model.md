@@ -24,7 +24,7 @@ Every shot prepares a fresh product of single-qubit Pauli eigenstates, applies o
 
 ## Recovery guarantee
 
-For $`0<\epsilon<J`$ and $`0<\rho<1/2`$, a classical estimator returns $`\widehat h\in[-J,J]^M`$ such that
+For $`\epsilon\in(0,J)`$ and $`\rho\in(0,1/2)`$, a classical estimator returns $`\widehat h\in[-J,J]^M`$ such that
 
 ```math
 \Pr\left[\max_a |\widehat h_a-h_a|\le\epsilon\right]\ge 1-\rho.
