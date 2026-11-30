@@ -1,0 +1,27 @@
+# Two-Snapshot Hamiltonian Learning
+
+> Worst-case calibration of a static local Pauli Hamiltonian using two fixed forward experiments and single-qubit preparation and readout.
+
+## Start here
+
+- [README](README.md): Question, guarantees, operational steps, and reproduction command.
+- [Scientific reading map](science/README.md): Dependencies among the model, proof and examples.
+- [Model and exact results](science/model.md): The supplied graph, repeatable unitary prefix, calibrated gap, static target, coefficient error and resource statements.
+
+## Science
+
+- [Forward overlap and locality](science/overlap_and_locality.md): How an unknown common unitary prefix cancels, and why only small connected supports are needed.
+- [Reconstruction](science/reconstruction.md): Product Pauli transfer estimators, probability guarantees, and inversion from the estimated short response.
+- [Chain precision](science/chain_precision.md): Interval tails, diagonal second moments and inverse-square precision.
+- [Timing and interpretation](science/interpretation.md): Exact single-time alias, schedule-specific lower bound, fixed differential error and centered jitter.
+- [Related work](references/RELATED_WORK.md): Long-time, product-control, short-time and locality antecedents.
+- [Bibliography](references/references.bib): Structured research references.
+
+## Study and reproduce
+
+- [Learning overview](learning/README.md): Single anchor and the route from definitions to the theorem.
+- [Watrous bridge](learning/BRIDGE.md): Source sections and notation used by the project.
+- [Milestones](learning/MILESTONES.md): Thirty ordered project-specific understanding targets.
+- [Verification guide](verification/README.md): Reproduction commands, seeds and expected results.
+
+The two settings share a repeatable unitary prefix. The target Hamiltonian is static during the gap. The duration dependence of the graph bound and its precision exponent are separate from the inverse-square chain bound. Reconstruction concerns the listed coefficient vector rather than global channel approximation. The finite verifier illustrates the mechanism and checks the arithmetic. The uniform guarantees rest on the written proofs.
