@@ -4,6 +4,11 @@ from itertools import product
 
 import numpy as np
 
+if __package__:
+    from .verify_patch import main as check_patch_calibration
+else:
+    from verify_patch import main as check_patch_calibration
+
 
 PAULIS = {
     "I": np.eye(2),
@@ -289,6 +294,7 @@ def main():
     check_graph("star", 5, [(0, 1), (0, 2), (0, 3), (0, 4)], 729)
     check_sampled_pipeline()
     check_alias()
+    check_patch_calibration()
 
 
 if __name__ == "__main__":

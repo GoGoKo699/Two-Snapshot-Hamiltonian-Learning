@@ -1,6 +1,6 @@
 # Two-Snapshot Hamiltonian Learning
 
-> Worst-case calibration of a static local Pauli Hamiltonian using two fixed forward experiments and single-qubit preparation and readout.
+> Calibration of local Hamiltonians from two fixed forward experiments, with a bounded-degree theorem for calibrated endpoints and a fixed-patch theorem with unknown preparation and readout.
 
 ## Start here
 
@@ -14,14 +14,18 @@
 - [Reconstruction](science/reconstruction.md): Product Pauli transfer estimators, probability guarantees, and inversion from the estimated short response.
 - [Chain precision](science/chain_precision.md): Interval tails, diagonal second moments and inverse-square precision.
 - [Timing and interpretation](science/interpretation.md): Exact single-time alias, schedule-specific lower bound, fixed differential error and centered jitter.
+- [Noisy fixed-patch theorem](science/fixed_patch.md): Relative transfer matrix, readout calibration through a weighted Gram equation, the reciprocal noise floor, and a fixed-patch ambiguity when the late dynamics cross its boundary.
+- [Noise-Limited Hamiltonian Learning](https://github.com/GoGoKo699/Noise-Limited-Hamiltonian-Learning): Sister project and source of the canonical reciprocal estimator and physical noise-floor example.
 - [Related work](references/RELATED_WORK.md): Long-time, product-control, short-time and locality antecedents.
 - [Bibliography](references/references.bib): Structured research references.
 
 ## Study and reproduce
 
 - [Learning overview](learning/README.md): Single anchor and the route from definitions to the theorem.
-- [Watrous bridge](learning/BRIDGE.md): Source sections and notation used by the project.
+- [Rivas–Huelga bridge](learning/BRIDGE.md): Common anchor sections, closed and open system conventions, and worked connections to the two protocols.
 - [Milestones](learning/MILESTONES.md): Thirty ordered project-specific understanding targets.
 - [Verification guide](verification/README.md): Reproduction commands, seeds and expected results.
 
 The two settings share a repeatable unitary prefix. The target Hamiltonian is static during the gap. The duration dependence of the graph bound and its precision exponent are separate from the inverse-square chain bound. Reconstruction concerns the listed coefficient vector rather than global channel approximation. The finite verifier illustrates the mechanism and checks the arithmetic. The uniform guarantees rest on the written proofs.
+
+In the fixed-patch extension the endpoints may have unknown, fixed and correlated noise with positive local visibilities. The late generator is wholly supported on the measured patch. Invertibility of the compressed prefix permits exact quotient cancellation, and the weighted Gram singular gap governs readout calibration. Read the fixed-patch proof for the distinct case of late terms outside the measured patch.
