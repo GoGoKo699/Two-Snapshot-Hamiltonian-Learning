@@ -21,19 +21,19 @@ The book supplies the operator, channel and measurement foundations. This projec
 |---|---|---|
 | $`\mathcal X`$ and $`A^*`$ | $`\mathcal H=(\mathbb C^2)^{\otimes n}`$ and $`A^\dagger`$ | The register's Hilbert space and the adjoint. |
 | $`\langle A,B\rangle=\operatorname{Tr}(A^*B)`$ | $`\langle A,B\rangle=2^{-n}\operatorname{Tr}(A^\dagger B)`$ | The factor $`2^{-n}`$ makes the unsigned Pauli strings orthonormal. Born probabilities still use the ordinary trace. |
-| $`\Phi(\rho)=W\rho W^*`$ | $`\mathcal A_W(Q)=W^\dagger QW`$ | The state map and its adjoint observable map obey $`\operatorname{Tr}(Q\Phi(\rho))=\operatorname{Tr}(\mathcal A_W(Q)\rho)`$. |
+| $`\Phi(\rho)=W\rho W^*`$ | $`\alpha_W(Q)=W^\dagger QW`$ | The state map and its adjoint observable map obey $`\operatorname{Tr}(Q\Phi(\rho))=\operatorname{Tr}(\alpha_W(Q)\rho)`$. |
 | $`\mu(b)`$ | $`(I+bQ)/2`$ for a one-qubit Pauli $`Q`$ and $`b\in\{-1,1\}`$ | The effect for outcome $`b`$ of the Pauli measurement. |
 | The register size when defining the matrix space | $`n`$ qubits and Hilbert-space dimension $`2^n`$ | One shot uses the full register. Each retained Pauli coordinate can be computed from the sites in its support. |
 
-Let $`U`$ be the common prefix and $`V=e^{-i\delta H}`$ the added interval. The later state map applies $`U`$ first and $`V`$ second, so its unitary is $`VU`$. For observables the order reverses. A later observable $`B`$ goes backward through $`V`$ and then through $`U`$. The two data sets determine Pauli coordinates of $`\mathcal A_U(A)`$ and $`\mathcal A_{VU}(B)`$ separately. With the full coordinates, their ordinary dot product is
+Let $`U`$ be the common prefix and $`V=e^{-i\delta H}`$ the added interval. The later state map applies $`U`$ first and $`V`$ second, so its unitary is $`VU`$. For observables the order reverses. A later observable $`B`$ goes backward through $`V`$ and then through $`U`$. The two data sets determine Pauli coordinates of $`\alpha_U(A)`$ and $`\alpha_{VU}(B)`$ separately. With the full coordinates, their ordinary dot product is
 
 ```math
-\langle \mathcal A_U(A),\mathcal A_{VU}(B)\rangle
-=\langle \mathcal A_U(A),\mathcal A_U(\mathcal A_V(B))\rangle
-=\langle A,\mathcal A_V(B)\rangle.
+\langle \alpha_U(A),\alpha_{VU}(B)\rangle
+=\langle \alpha_U(A),\alpha_U(\alpha_V(B))\rangle
+=\langle A,\alpha_V(B)\rangle.
 ```
 
-The last equality uses the isometry of unitary conjugation under the normalized trace inner product. Computing this number requires neither an inverse run on the device nor a quantum link between the shots.
+The last equality uses the isometry of unitary conjugation under the normalized trace inner product. The two forward experiments produce independent classical records, and their dot product is computed offline.
 
 ## One qubit with a noncommuting prefix
 
@@ -54,4 +54,4 @@ In exact arithmetic the dot product is $`a\cdot b=\sin\phi`$. If the promised co
 
 Three steps are specific to the research result. [Product-Pauli statistics](../science/overlap_and_locality.md#obtain-pauli-coefficients-from-product-shots) estimate the observable coordinates from separate shot records. [Connected-support locality](../science/overlap_and_locality.md#control-the-connected-support) bounds the missing dot product when both vectors are kept only on enumerable labels. [Local inversion](../science/reconstruction.md) uses the measured short-interval responses to return every candidate coefficient with a common error guarantee.
 
-The prefix cancels at the exact-overlap level for any common unitary. Its bounded-degree local generator and elapsed time enter the resource proof through the two individual Pauli expansions. The [chain analysis](../science/chain_precision.md) explains how faster interval tails improve the shot bound, and the [timing scope](../science/model.md#scope-of-the-timing-model) describes which timing changes the overlap can absorb.
+The prefix cancels at the exact-overlap level for any common unitary. Its bounded-degree local generator and elapsed time enter the resource proof through the two individual Pauli expansions. The [chain analysis](../science/chain_precision.md) explains how faster interval tails improve the shot bound. The [timing account](../science/interpretation.md) analyzes common timing shifts, errors in the calibrated delay, and shot-to-shot jitter.

@@ -337,21 +337,21 @@ Read the [Watrous bridge](BRIDGE.md) for targeted sections of the single educati
 
 **Prerequisites.** [M02](#m02-unitary-evolution-and-global-phase), [M09](#m09-common-history-and-a-static-target), [M12](#m12-the-complete-learning-problem), [M23](#m23-the-bounded-degree-recovery-guarantee).
 
-**Conceptual connection.** The obstruction concerns identifiability before sampling. Once the alias is separated, finite-shot precision remains a distinct requirement.
+**Conceptual connection.** The obstruction concerns identifiability before sampling. Once the alias is separated, finite-shot precision remains a distinct requirement. On chains whose pattern includes a local $`Z`$ term at every site, simultaneous sign recovery also gives the confidence overhead in the chain upper bound.
 
-**Canonical sources.** [One-setting obstruction and lower bounds](../science/chain_precision.md#one-setting-ambiguity-and-shot-lower-bounds).
+**Canonical sources.** [One-setting obstruction and lower bounds](../science/chain_precision.md#one-setting-ambiguity-and-shot-lower-bounds) and [simultaneous chain recovery](../science/chain_precision.md#simultaneous-recovery-on-an-extensive-chain).
 
 ### M28 Calibrated delay and timing errors
 
 **Central question.** Which timing changes preserve the two-setting interpretation?
 
-**Understanding target.** Separate a reproducible common shift from a systematic error in the duration difference. Explain why shot-to-shot changes in the common history require a different model.
+**Understanding target.** Separate a reproducible common shift from a systematic error in the duration difference. Explain why independent jitter can damp both transfer vectors and how centered stop errors within a static interval enter a second-order bias bound.
 
 **Prerequisites.** [M09](#m09-common-history-and-a-static-target), [M13](#m13-cancellation-by-an-overlap), [M21](#m21-a-stable-inverse-for-the-response-map), [M27](#m27-one-setting-can-have-an-exact-alias).
 
-**Conceptual connection.** A stable inverse does not remove bias from an incorrect relative duration. The timing assumptions identify what the procedure can calibrate.
+**Conceptual connection.** The inverse is stable to response error, and an incorrect delay shifts the response systematically. The timing assumptions identify what the procedure can calibrate.
 
-**Canonical sources.** [Watrous The inverse is stable to response error, and an incorrect delay shifts the response systematically. The timing assumptions identify what the procedure can calibrate.](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf) and [Timing scope](../science/model.md#scope-of-the-timing-model).
+**Canonical sources.** [Timing scope](../science/model.md#scope-of-the-timing-model) and [shot-to-shot jitter](../science/interpretation.md#shot-to-shot-timing-fluctuations).
 
 ### M29 Verify a finite experiment
 
