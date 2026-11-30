@@ -24,7 +24,7 @@ For a fixed output Pauli $`Q`$, the one-shot features $`X_{P,Q}`$ from [the prod
 
 ```math
 \mathbb E[X_{P,Q} X_{P',Q}]
-=\mathbf 1_{P=P'}3^{\operatorname{wt}(P)+\operatorname{wt}(Q)}.
+=\mathbf 1_{P=P'}3^{\mathrm{wt}(P)+\mathrm{wt}(Q)}.
 ```
 
 The output parity in the product squares to one. For distinct $`P,P'`$, either they require conflicting axes at the same input site or an unmatched input sign has mean zero. The output parity cancels even though the individual output outcomes depend on the input state.
@@ -32,13 +32,13 @@ The output parity in the product squares to one. For distinct $`P,P'`$, either t
 Let $`a,b`$ denote the retained coefficient vectors and use independent groups of $`m`$ shots from their respective settings to form their means $`\widehat a,\widehat b`$. With covariance matrices $`C_a,C_b`$, independence and centered errors yield
 
 ```math
-\operatorname{Var}(\widehat a^{\mathsf T}\widehat b)
-=b^{\mathsf T}C_a b+a^{\mathsf T}C_b a+\operatorname{Tr}(C_a C_b).
+\mathrm{Var}(\widehat a^{\mathsf T}\widehat b)
+=b^{\mathsf T}C_a b+a^{\mathsf T}C_b a+\mathrm{Tr}(C_a C_b).
 ```
 
 To see this, expand the dot product error into two linear terms and the dot product of the centered errors. The three terms are pairwise uncorrelated. Each mean covariance is dominated in positive semidefinite order by its diagonal second-moment matrix divided by $`m`$.
 
-The interval tail implies that $`\sum_P 3^{w(P)}|a_P|^2`$ and the corresponding sum for $`b`$ are bounded uniformly in $`L_0`$, the number of qubits, and the allowed Hamiltonians. This follows by summing over integer $`w`$ and using the superexponential squared tail. Since $`\operatorname{wt}(P)\le w(P)`$ and the output probes have weight at most $`k`$, the two linear terms contribute $`O_{R,D,J,\tau,k}(1/m)`$. By positive semidefinite domination and the label count, the trace term is at most $`\exp(O(L_0))/m^2`$ at fixed $`k`$.
+The interval tail implies that $`\sum_P 3^{w(P)}|a_P|^2`$ and the corresponding sum for $`b`$ are bounded uniformly in $`L_0`$, the number of qubits, and the allowed Hamiltonians. This follows by summing over integer $`w`$ and using the superexponential squared tail. Since $`\mathrm{wt}(P)\le w(P)`$ and the output probes have weight at most $`k`$, the two linear terms contribute $`O_{R,D,J,\tau,k}(1/m)`$. By positive semidefinite domination and the label count, the trace term is at most $`\exp(O(L_0))/m^2`$ at fixed $`k`$.
 
 ## Sample complexity on chains
 

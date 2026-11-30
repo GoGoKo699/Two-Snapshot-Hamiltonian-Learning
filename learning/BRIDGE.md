@@ -20,8 +20,8 @@ The book supplies the operator, channel and measurement foundations. This projec
 | Watrous | Here | Meaning |
 |---|---|---|
 | $`\mathcal X`$ and $`A^*`$ | $`\mathcal H=(\mathbb C^2)^{\otimes n}`$ and $`A^\dagger`$ | The register's Hilbert space and the adjoint. |
-| $`\langle A,B\rangle=\operatorname{Tr}(A^*B)`$ | $`\langle A,B\rangle=2^{-n}\operatorname{Tr}(A^\dagger B)`$ | The factor $`2^{-n}`$ makes the unsigned Pauli strings orthonormal. Born probabilities still use the ordinary trace. |
-| $`\Phi(\rho)=W\rho W^*`$ | $`\alpha_W(Q)=W^\dagger QW`$ | The state map and its adjoint observable map obey $`\operatorname{Tr}(Q\Phi(\rho))=\operatorname{Tr}(\alpha_W(Q)\rho)`$. |
+| $`\langle A,B\rangle=\mathrm{Tr}(A^*B)`$ | $`\langle A,B\rangle=2^{-n}\mathrm{Tr}(A^\dagger B)`$ | The factor $`2^{-n}`$ makes the unsigned Pauli strings orthonormal. Born probabilities still use the ordinary trace. |
+| $`\Phi(\rho)=W\rho W^*`$ | $`\alpha_W(Q)=W^\dagger QW`$ | The state map and its adjoint observable map obey $`\mathrm{Tr}(Q\Phi(\rho))=\mathrm{Tr}(\alpha_W(Q)\rho)`$. |
 | $`\mu(b)`$ | $`(I+bQ)/2`$ for a one-qubit Pauli $`Q`$ and $`b\in\{-1,1\}`$ | The effect for outcome $`b`$ of the Pauli measurement. |
 | The register size when defining the matrix space | $`n`$ qubits and Hilbert-space dimension $`2^n`$ | One shot uses the full register. Each retained Pauli coordinate can be computed from the sites in its support. |
 

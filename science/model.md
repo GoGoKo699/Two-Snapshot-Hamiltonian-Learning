@@ -4,7 +4,7 @@ A device can offer two repeatable forward experiments even when it cannot isolat
 
 ## Supplied experiments
 
-Let $`\mathcal P_n=\{I,X,Y,Z\}^{\otimes n}`$ be the Hermitian Pauli basis with normalized inner product $`\langle A,B\rangle=2^{-n}\operatorname{Tr}(A^\dagger B)`$. A known list of $`M`$ distinct nonidentity Pauli strings $`P_a`$ contains the allowed target and prefix terms. A string has at most $`k`$ nonidentity sites, and at most $`D`$ strings meet any site. Zero coefficients are allowed. Join two qubits if some allowed term meets both. The resulting interaction graph has maximum degree at most $`D(k-1)`$. Its connected components need not lie in a spatial lattice.
+Let $`\mathcal P_n=\{I,X,Y,Z\}^{\otimes n}`$ be the Hermitian Pauli basis with normalized inner product $`\langle A,B\rangle=2^{-n}\mathrm{Tr}(A^\dagger B)`$. A known list of $`M`$ distinct nonidentity Pauli strings $`P_a`$ contains the allowed target and prefix terms. A string has at most $`k`$ nonidentity sites, and at most $`D`$ strings meet any site. Zero coefficients are allowed. Join two qubits if some allowed term meets both. The resulting interaction graph has maximum degree at most $`D(k-1)`$. Its connected components need not lie in a spatial lattice.
 
 The target is the static Hamiltonian $`H=\sum_a h_aP_a`$ with real $`|h_a|\le J`$, for known $`J>0`$. The two settings offer the channels of the unitaries
 
