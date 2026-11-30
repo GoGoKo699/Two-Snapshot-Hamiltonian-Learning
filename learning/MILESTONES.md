@@ -1,8 +1,8 @@
 # Project understanding map
 
-The 30 milestones give a common route through the science. The **12 background and preliminaries milestones** establish the device interface and the operator and statistical language needed to describe it. The **18 narrative and innovation milestones** connect the overlap mechanism to the bounded-degree proof, the chain precision refinement, and the limits of the access model.
+The 30 milestones give a common route through the science. The **12 background and preliminaries milestones** establish the device interface and the operator and statistical language needed to describe it. The **18 narrative and innovation milestones** connect the overlap mechanism to bounded-degree recovery and chain precision, then compare it with the fixed-patch protocol for noisy endpoints.
 
-Read the [Watrous bridge](BRIDGE.md) for targeted sections of the single educational anchor, John Watrous's *The Theory of Quantum Information*. The scientific model and proof pages give the exact statements.
+Read the [Rivas–Huelga bridge](BRIDGE.md) for the relevant sections of the common educational anchor, *Open Quantum Systems: An Introduction* (first edition, 2012). The bridge identifies supplemental Watrous sections where they help with basic probability and measurement conventions.
 
 | Phase | Milestones | What connects |
 |---|---|---|
@@ -11,7 +11,7 @@ Read the [Watrous bridge](BRIDGE.md) for targeted sections of the single educati
 | Narrative and innovation | [M13](#m13-cancellation-by-an-overlap)–[M19](#m19-parities-reuse-a-common-shot-record) | Prefix cancellation, measurable coordinates, and an efficient overlap estimate |
 | Narrative and innovation | [M20](#m20-selecting-a-probe-for-each-coefficient)–[M23](#m23-the-bounded-degree-recovery-guarantee) | The response map, stable reconstruction, and the main theorem |
 | Narrative and innovation | [M24](#m24-faster-tails-on-a-finite-range-chain)–[M27](#m27-one-setting-can-have-an-exact-alias) | Chain precision and one-setting limits |
-| Narrative and innovation | [M28](#m28-calibrated-delay-and-timing-errors)–[M30](#m30-the-complete-scientific-result) | Timing scope, finite checks, and the full result |
+| Narrative and innovation | [M28](#m28-calibrated-delay-and-timing-errors)–[M30](#m30-the-complete-scientific-result) | Timing scope, the fixed-patch experiment, and the scope of the two recovery results |
 
 ## Phase I — Background and preliminaries
 
@@ -25,7 +25,7 @@ Read the [Watrous bridge](BRIDGE.md) for targeted sections of the single educati
 
 **Conceptual connection.** The candidate list is supplied. Learning every coefficient, including possible zeros, gives a complete answer within that list.
 
-**Canonical sources.** [Watrous §§1.1.2–1.1.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf) and [Scientific model](../science/model.md#supplied-experiments).
+**Canonical sources.** [Rivas–Huelga §3](https://arxiv.org/pdf/1104.5242#page=18) and [Scientific model](../science/model.md#supplied-experiments).
 
 ### M02 Unitary evolution and global phase
 
@@ -37,7 +37,7 @@ Read the [Watrous bridge](BRIDGE.md) for targeted sections of the single educati
 
 **Conceptual connection.** This explains why the candidate list excludes the identity before any limits on the number of settings are considered.
 
-**Canonical sources.** [Watrous §2.2.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) and [Scientific model](../science/model.md#supplied-experiments).
+**Canonical sources.** [Rivas–Huelga §§2.2, 3](https://arxiv.org/pdf/1104.5242#page=18) and [Scientific model](../science/model.md#supplied-experiments).
 
 ### M03 Product-state preparation
 
@@ -49,7 +49,7 @@ Read the [Watrous bridge](BRIDGE.md) for targeted sections of the single educati
 
 **Conceptual connection.** Each preparation supplies a controlled input without entangling an additional system with the device.
 
-**Canonical sources.** [Watrous §2.1.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) and [Scientific model](../science/model.md#supplied-experiments).
+**Canonical sources.** [Rivas–Huelga §3](https://arxiv.org/pdf/1104.5242#page=18), [Watrous §2.1.2, supplemental](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf), and [Scientific model](../science/model.md#supplied-experiments).
 
 ### M04 Measurement signs and parity
 
@@ -61,7 +61,7 @@ Read the [Watrous bridge](BRIDGE.md) for targeted sections of the single educati
 
 **Conceptual connection.** The estimator can use a multiqubit Pauli observable even though the quantum operations at readout act on single sites.
 
-**Canonical sources.** [Watrous §§2.3.1–2.3.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) and [Product endpoint estimator](../science/overlap_and_locality.md#obtain-pauli-coefficients-from-product-shots).
+**Canonical sources.** [Watrous §§2.3.1–2.3.2, supplemental](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) and [Product endpoint estimator](../science/overlap_and_locality.md#obtain-pauli-coefficients-from-product-shots).
 
 ### M05 The normalized Pauli basis
 
@@ -73,7 +73,7 @@ Read the [Watrous bridge](BRIDGE.md) for targeted sections of the single educati
 
 **Conceptual connection.** An operator overlap is an ordinary dot product of the Pauli coefficients that the protocol will estimate.
 
-**Canonical sources.** [Watrous §§1.1.1–1.1.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf) and [Relative-interval identity](../science/overlap_and_locality.md#recover-the-late-interval).
+**Canonical sources.** [Rivas–Huelga §§2.1, 5.2](https://arxiv.org/pdf/1104.5242#page=37), [Watrous §§1.1.1–1.1.3, supplemental](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf), and [Relative-interval identity](../science/overlap_and_locality.md#recover-the-late-interval).
 
 ### M06 State and observable pictures
 
@@ -85,7 +85,7 @@ Read the [Watrous bridge](BRIDGE.md) for targeted sections of the single educati
 
 **Conceptual connection.** This ordering specifies where the common conjugation sits in both snapshot vectors.
 
-**Canonical sources.** [Watrous §1.1.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf), [§2.2.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) and [Relative-interval identity](../science/overlap_and_locality.md#recover-the-late-interval).
+**Canonical sources.** [Rivas–Huelga §§3, 4.5](https://arxiv.org/pdf/1104.5242#page=18) and [Relative-interval identity](../science/overlap_and_locality.md#recover-the-late-interval).
 
 ### M07 The candidate interaction graph
 
@@ -109,13 +109,13 @@ Read the [Watrous bridge](BRIDGE.md) for targeted sections of the single educati
 
 **Conceptual connection.** Repeated commutators create connected sequences of touched terms even when an individual resulting Pauli string has holes.
 
-**Canonical sources.** [Watrous §1.1.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf) and [Connected-support bound](../science/overlap_and_locality.md#control-the-connected-support).
+**Canonical sources.** [Rivas–Huelga §§2.2, 3](https://arxiv.org/pdf/1104.5242#page=18) and [Connected-support bound](../science/overlap_and_locality.md#control-the-connected-support).
 
 ### M09 Common history and a static target
 
 **Central question.** Which part of the device history is the learning target?
 
-**Understanding target.** Separate the possibly time-dependent prefix from the static generator during the added interval. Distinguish the calibrated duration difference from a bound on the total evolution time.
+**Understanding target.** Separate the possibly time-dependent prefix from the static generator during the added interval. Distinguish the calibrated duration difference from a bound on the total evolution time. Explain why a fixed gap can have a time-independent open-system generator even when the prefix is a unitary.
 
 **Prerequisites.** [M02](#m02-unitary-evolution-and-global-phase), [M06](#m06-state-and-observable-pictures), [M07](#m07-the-candidate-interaction-graph).
 
@@ -133,7 +133,7 @@ Read the [Watrous bridge](BRIDGE.md) for targeted sections of the single educati
 
 **Conceptual connection.** The proof must convert errors in observable overlaps into a uniform coefficient-vector error bound.
 
-**Canonical sources.** [Watrous §§1.1.1, 1.2.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf) and [Scientific model](../science/model.md#supplied-experiments).
+**Canonical sources.** [Watrous §§1.1.1, 1.2.2, supplemental](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf) and [Scientific model](../science/model.md#supplied-experiments).
 
 ### M11 One shot and many estimates
 
@@ -145,7 +145,7 @@ Read the [Watrous bridge](BRIDGE.md) for targeted sections of the single educati
 
 **Conceptual connection.** A shared record feeds many estimates. The resource count still charges the whole register on every repetition.
 
-**Canonical sources.** [Watrous §1.2.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf) and [Device and classical costs](../science/model.md#device-and-classical-costs).
+**Canonical sources.** [Watrous §1.2.2, supplemental](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf) and [Device and classical costs](../science/model.md#device-and-classical-costs).
 
 ### M12 The complete learning problem
 
@@ -155,9 +155,11 @@ Read the [Watrous bridge](BRIDGE.md) for targeted sections of the single educati
 
 **Prerequisites.** [M01](#m01-the-terms-of-a-hamiltonian), [M07](#m07-the-candidate-interaction-graph), [M09](#m09-common-history-and-a-static-target), [M10](#m10-coefficient-accuracy-and-statistical-bias), [M11](#m11-one-shot-and-many-estimates).
 
-**Conceptual connection.** The following milestones solve this particular device-access problem with a measurable cost and a classical output.
+**Conceptual connection.** The bounded-degree theorem uses calibrated endpoints. When only a patch is measured and preparation and readout are unknown, specify which operations are trusted, what local visibilities are promised, and whether the late generator acts wholly on that patch.
 
-**Canonical sources.** [Scientific model](../science/model.md#supplied-experiments).
+**Canonical sources.** [Scientific model](../science/model.md#supplied-experiments) and [Fixed-patch model](../science/fixed_patch.md).
+
+The closed and open channel concepts meet at [M29](#m29-verify-a-finite-experiment). Use the earlier unitary milestones to follow the graph proof before comparing it with the fixed-patch extension.
 
 ## Phase II — Narrative and innovation
 
@@ -171,7 +173,7 @@ Read the [Watrous bridge](BRIDGE.md) for targeted sections of the single educati
 
 **Conceptual connection.** The computation takes place on two classical vectors estimated independently. The device only supplies forward experiments.
 
-**Canonical sources.** [Watrous §1.1.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf), [§2.2.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) and [Relative-interval identity](../science/overlap_and_locality.md#recover-the-late-interval).
+**Canonical sources.** [Rivas–Huelga §§3, 4.5](https://arxiv.org/pdf/1104.5242#page=18) and [Relative-interval identity](../science/overlap_and_locality.md#recover-the-late-interval).
 
 ### M14 A noncommuting one-qubit example
 
@@ -195,7 +197,7 @@ Read the [Watrous bridge](BRIDGE.md) for targeted sections of the single educati
 
 **Conceptual connection.** The two experiments produce numerical coordinates through the same single-qubit preparation and measurement procedure.
 
-**Canonical sources.** [Watrous §1.2.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf), [§2.3.1](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) and [Product endpoint estimator](../science/overlap_and_locality.md#obtain-pauli-coefficients-from-product-shots).
+**Canonical sources.** [Watrous §1.2.2, supplemental](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf) and [§2.3.1, supplemental](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) and [Product endpoint estimator](../science/overlap_and_locality.md#obtain-pauli-coefficients-from-product-shots).
 
 ### M16 The connected set covering a Pauli support
 
@@ -231,7 +233,7 @@ Read the [Watrous bridge](BRIDGE.md) for targeted sections of the single educati
 
 **Conceptual connection.** The locality bound turns estimation of the full overlap into estimation on a finite, enumerable label family.
 
-**Canonical sources.** [Watrous §1.1.1](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf) and [Overlap estimation](../science/overlap_and_locality.md#estimate-the-overlap).
+**Canonical sources.** [Watrous §1.1.1, supplemental](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf) and [Overlap estimation](../science/overlap_and_locality.md#estimate-the-overlap).
 
 ### M19 Parities reuse a common shot record
 
@@ -243,7 +245,7 @@ Read the [Watrous bridge](BRIDGE.md) for targeted sections of the single educati
 
 **Conceptual connection.** The estimator derives many local responses from two batches while charging each full-register shot and its record.
 
-**Canonical sources.** [Watrous §1.2.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf) and [Overlap estimation](../science/overlap_and_locality.md#estimate-the-overlap).
+**Canonical sources.** [Watrous §1.2.2, supplemental](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf) and [Overlap estimation](../science/overlap_and_locality.md#estimate-the-overlap).
 
 ### M20 Selecting a probe for each coefficient
 
@@ -291,7 +293,7 @@ Read the [Watrous bridge](BRIDGE.md) for targeted sections of the single educati
 
 **Conceptual connection.** Fix local bounds and elapsed time when reading polynomial precision cost. Keep the hardware and classical resource counts attached to the actual protocol.
 
-**Canonical sources.** [Recovery guarantee](../science/model.md#recovery-guarantee).
+**Canonical sources.** [Recovery guarantee](../science/model.md#recovery-guarantee) and [Fixed-patch theorem](../science/fixed_patch.md).
 
 ### M24 Faster tails on a finite-range chain
 
@@ -315,7 +317,7 @@ Read the [Watrous bridge](BRIDGE.md) for targeted sections of the single educati
 
 **Conceptual connection.** Reading the variance in the Pauli basis avoids a separate worst-case concentration penalty for every coordinate.
 
-**Canonical sources.** [Watrous §1.2.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf) and [Overlap variance](../science/chain_precision.md#variance-of-a-product-of-sample-means).
+**Canonical sources.** [Watrous §1.2.2, supplemental](https://cs.uwaterloo.ca/~watrous/TQI/TQI.1.pdf) and [Overlap variance](../science/chain_precision.md#variance-of-a-product-of-sample-means).
 
 ### M26 Inverse-square precision on a chain
 
@@ -355,24 +357,24 @@ Read the [Watrous bridge](BRIDGE.md) for targeted sections of the single educati
 
 ### M29 Verify a finite experiment
 
-**Central question.** What can the runnable examples check?
+**Central question.** What survives when the two snapshots have unknown endpoint gains and the late evolution can be dissipative?
 
-**Understanding target.** Use the independent forward records to check the signs, overlap, and returned coefficients on the supplied examples. Connect those outputs to the proof obligations for arbitrary size and confidence.
+**Understanding target.** Use the measured matrix quotient to remove the compressed prefix and the preparation gains. Explain why its logarithm leaves a similarity by the readout gains. Use the weighted Gram equations to identify when the gains can be inferred, and trace what reciprocal entries still reveal without that inference.
 
 **Prerequisites.** [M14](#m14-a-noncommuting-one-qubit-example), [M19](#m19-parities-reuse-a-common-shot-record), [M21](#m21-a-stable-inverse-for-the-response-map), [M26](#m26-inverse-square-precision-on-a-chain), [M28](#m28-calibrated-delay-and-timing-errors).
 
-**Conceptual connection.** The finite checks expose errors in the estimator and conventions. The locality, convergence and shot theorems supply the general guarantees.
+**Conceptual connection.** Compare the finite examples for unitary overlap, patch readout calibration, and hidden late interactions. In the patch case, distinguish leakage of the prefix from a late generator that crosses the patch boundary. The examples check the algebra and ambiguity on specified instances.
 
-**Canonical sources.** [Verification guide](../verification/README.md).
+**Canonical sources.** [Rivas–Huelga §§4.4–4.5 and 5.2](https://arxiv.org/pdf/1104.5242#page=31), [Fixed-patch theorem](../science/fixed_patch.md), and [Verification guide](../verification/README.md).
 
 ### M30 The complete scientific result
 
 **Central question.** What can be learned from two forward settings, and at what cost?
 
-**Understanding target.** Explain the experiment, cancellation, graph approximation, stable inverse and chain refinement as one method. State the role of the common unitary, known graph, calibrated delay, and fixed elapsed-time regime.
+**Understanding target.** Explain how the two records yield a late response in the calibrated graph theorem and in the noisy fixed-patch theorem. State the access and precision guarantees of each, the chain refinement, and which ambiguities either approach can resolve.
 
 **Prerequisites.** [M12](#m12-the-complete-learning-problem), [M23](#m23-the-bounded-degree-recovery-guarantee), [M26](#m26-inverse-square-precision-on-a-chain), [M27](#m27-one-setting-can-have-an-exact-alias), [M28](#m28-calibrated-delay-and-timing-errors), [M29](#m29-verify-a-finite-experiment).
 
-**Conceptual connection.** The result identifies the interactions in the added static interval in a fixed input–output basis. The full account makes the access requirements, precision and time costs visible.
+**Conceptual connection.** The graph result uses locality to estimate an overlap. The patch result uses finite transfer matrices and distinguishes readout calibration error from the irreducible ambiguity of some noisy models. Both account for the actual forward evolution and full-register measurements used to obtain the data.
 
-**Canonical sources.** [Recovery guarantee](../science/model.md#recovery-guarantee).
+**Canonical sources.** [Recovery guarantee](../science/model.md#recovery-guarantee) and [Fixed-patch theorem](../science/fixed_patch.md).

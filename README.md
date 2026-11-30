@@ -11,11 +11,14 @@ Let $`U`$ be the shared prefix and $`V=e^{-i\delta H}`$ the target evolution ove
 
 The two long experiments estimate the terms on the left. The result on the right is the local short-interval response that identifies the Hamiltonian.
 
+**Sister project.** [Noise-Limited Hamiltonian Learning](https://github.com/GoGoKo699/Noise-Limited-Hamiltonian-Learning) studies what unknown state preparation and readout can conceal in open-system dynamics. Our [shared fixed-patch result](science/fixed_patch.md) brings that question to two forward settings. A matrix quotient removes the common prefix and preparation gains when the late generator is confined to the measured patch and the compressed prefix is invertible. In the leakage-free case, a positive singular gap in the measured Gram equations identifies the readout gain ratios. A finite-chain example shows why confinement of the late generator matters.
+
 | Result | What it gives |
 | --- | --- |
 | [Two settings on bounded-degree graphs](science/model.md) | All couplings to simultaneous error $`\varepsilon`$ with failure probability $`\rho`$. At fixed elapsed time, the number of device shots is polynomial in inverse precision and logarithmic in system size and inverse failure probability. |
 | [Inverse-square precision on chains](science/chain_precision.md) | $`O(\varepsilon^{-2}\log(n/\rho))`$ shots for fixed elapsed time, calibrated gap and local parameters. |
 | [Single-setting ambiguity and timing](science/interpretation.md) | On one qubit two different coefficients can produce the same channel. A small gap separates them, with a statistical cost that grows as the gap shrinks. |
+| [Two settings on a noisy fixed patch](science/fixed_patch.md) | The late generator up to a readout similarity. Weighted Gram equations give an error bound for gain calibration in terms of prefix leakage and the measured singular gap. Reciprocal entries retain the noise-limited coefficient guarantee when the gains cannot be calibrated. |
 
 ## Run the two-setting protocol
 
@@ -24,6 +27,10 @@ The two long experiments estimate the terms on the left. The result on the right
 3. **Fit the coefficients.** Form the signed transfer estimates on rooted connected supports and compute the paired response using independent records. Use the [projected reconstruction](science/reconstruction.md) to return one real coefficient per supplied term.
 
 Each shot uses one native forward evolution, $`O(n)`$ single-qubit preparations and readouts, and $`O(n)`$ classical records. Device time includes the complete prefix on every shot. The protocol requires a small, accurately calibrated difference between the settings. The general graph bound can grow rapidly with the prefix duration. [Guarantees and resource account](science/model.md)
+
+### Fixed patch with unknown endpoints
+
+Choose the measured patch and a short calibrated gap. Apply trusted single-qubit Clifford gates and random Pauli gates around one forward setting per shot, then record signed parities. Use the same fixed preparation and readout for both settings. Classically, form the quotient of the two measured transfer matrices and take its logarithm. Use the first snapshot's weighted Gram equations to estimate relative readout gains when its singular gap is large enough for the required accuracy. The reciprocal estimator gives a coefficient bound without that calibration step. [Assumptions, algorithm, and resources](science/fixed_patch.md)
 
 ## Read the science
 
@@ -35,11 +42,12 @@ Start with the [science map](science/README.md) or go directly to the [model and
 | How do the signed outcomes give a stable inverse? | [Product readout and reconstruction](science/reconstruction.md) |
 | Why can the shot cost reach inverse-square precision on chains? | [Finite-range chain theorem](science/chain_precision.md) |
 | What changes when the timing is imperfect? | [Aliasing, timing and scope](science/interpretation.md) |
+| What can two settings recover when endpoints are uncalibrated? | [Fixed-patch quotient, readout calibration, and limits](science/fixed_patch.md) |
 | How does it compare with long-time and control-free learning? | [Related work](references/RELATED_WORK.md) |
 
 ## Learn the project
 
-The educational anchor is John Watrous's *The Theory of Quantum Information* (Cambridge University Press, 2018). The [source bridge](learning/BRIDGE.md) connects the anchor's operator, channel and measurement conventions to the protocol. The [learning map](learning/README.md) leads to 30 [milestones](learning/MILESTONES.md) covering the background and the research result. The [reading guide](llms.txt) maps common questions to the authoritative files.
+The educational anchor shared with the sister project is Ángel Rivas and Susana F. Huelga's *Open Quantum Systems: An Introduction* (Springer, first edition, 2012). The [source bridge](learning/BRIDGE.md) connects unitary and Markovian evolution to the two protocols. The [learning map](learning/README.md) leads to 30 [milestones](learning/MILESTONES.md) covering the background and research. The [reading guide](llms.txt) maps common questions to the authoritative files.
 
 ## Reproduce the finite checks
 
@@ -50,7 +58,7 @@ python3 -m pip install -r verification/requirements.txt
 python3 verification/verify.py
 ```
 
-The [verification account](verification/README.md) documents the chain, branching graph, finite product-shot reconstruction and timing examples. The written proofs establish the uniform error and resource bounds.
+The [verification account](verification/README.md) documents the chain, branching graph, finite product-shot reconstruction, timing, and noisy fixed-patch examples. The written proofs establish the uniform error and resource bounds.
 
 ## Purpose and contact
 
