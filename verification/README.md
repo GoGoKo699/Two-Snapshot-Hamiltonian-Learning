@@ -1,0 +1,23 @@
+# Reproduce the finite checks
+
+Run the verifier from the repository root with Python and NumPy.
+
+```sh
+python3 -m pip install -r verification/requirements.txt
+python3 verification/verify.py
+```
+
+The [model](../science/model.md) defines the two evolution settings and the reconstruction target. The verifier uses small dense matrices to compare against exact calculations and simulate the product-state experiments.
+
+| Check | What the script verifies |
+| --- | --- |
+| Four-qubit chain and five-qubit star | Each repeating prefix consists of two different local evolutions and fails to commute with the target Hamiltonian. The dot product of the two Pauli vectors matches the directly computed short evolution. |
+| Connected support and inversion | The script enumerates rooted hulls, checks the omitted-overlap and weighted-moment bounds, checks projected Taylor terms, and recovers the target coefficients by iteration from zero. With a two-site cutoff the overlap bias is about 0.023 on the chain and 0.20 on the star for these instances. |
+| Independent product shots | A seeded two-qubit experiment estimates both Pauli vectors from measured parities, takes medians of independent group overlaps, and recovers the target coefficients from the sampled response. The script also checks the feature means and diagonal second moments by summing the exact outcome distributions. |
+| Timing and aliasing | Positive and negative deterministic delay errors satisfy the bias bound in both graphs. Opposite one-qubit Hamiltonians give the same first-setting channel and distinct second-setting channels. |
+
+## Sampled reconstruction
+
+The two target terms are `XX` and `ZI` with coefficients `(0.62, -0.42)`. They anticommute, so their squared Hamiltonian is scalar and the response is $\mathrm{sinc}(2\delta\lVert h\rVert_2)h$, where $\mathrm{sinc}(x)=\sin(x)/x$. For this pair, the correction to the identity has maximum-norm Lipschitz constant at most $4\delta^2$ on the coefficient cube. This permits the example's delay of `0.2` under an instance-specific bound.
+
+The simulation independently draws nine groups of 250,000 shots at each setting. It uses multinomial histograms with the same distribution as counts from individual shots. With seed `52301`, the returned coefficients are approximately `(0.626806, -0.411612)`, with maximum error `0.0084`. The script checks the finite example and its specified tolerance. The asymptotic resource guarantees follow from the [proofs](../science/model.md).
