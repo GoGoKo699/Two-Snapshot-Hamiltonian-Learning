@@ -2,6 +2,8 @@
 
 A device can offer two repeatable forward experiments even when it cannot isolate the short dynamics between them. This model learns the static Hamiltonian governing that interval. The preceding unitary dynamics are unknown and may vary in time.
 
+For an alternative with **two well-separated times**, the [static chain theorem](golden_chain.md) trades the arbitrary prefix for a single nearest-neighbor Hamiltonian throughout. In that account δ denotes failure probability. In the model below δ is the duration difference.
+
 ## Supplied experiments
 
 Let $`\mathcal P_n=\{I,X,Y,Z\}^{\otimes n}`$ be the Hermitian Pauli basis with normalized inner product $`\langle A,B\rangle=2^{-n}\mathrm{Tr}(A^\dagger B)`$. A known list of $`M`$ distinct nonidentity Pauli strings $`P_a`$ contains the allowed target and prefix terms. A string has at most $`k`$ nonidentity sites, and at most $`D`$ strings meet any site. Zero coefficients are allowed. Join two qubits if some allowed term meets both. The resulting interaction graph has maximum degree at most $`D(k-1)`$. Its connected components need not lie in a spatial lattice.

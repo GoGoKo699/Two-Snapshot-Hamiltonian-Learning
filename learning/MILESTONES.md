@@ -11,7 +11,7 @@ Read the [Rivas–Huelga bridge](BRIDGE.md) for the relevant sections of the com
 | Narrative and innovation | [M13](#m13-cancellation-by-an-overlap)–[M19](#m19-parities-reuse-a-common-shot-record) | Prefix cancellation, measurable coordinates, and an efficient overlap estimate |
 | Narrative and innovation | [M20](#m20-selecting-a-probe-for-each-coefficient)–[M23](#m23-the-bounded-degree-recovery-guarantee) | The response map, stable reconstruction, and the main theorem |
 | Narrative and innovation | [M24](#m24-faster-tails-on-a-finite-range-chain)–[M27](#m27-one-setting-can-have-an-exact-alias) | Chain precision and one-setting limits |
-| Narrative and innovation | [M28](#m28-calibrated-delay-and-timing-errors)–[M30](#m30-the-complete-scientific-result) | Timing scope, the fixed-patch experiment, and the scope of the two recovery results |
+| Narrative and innovation | [M28](#m28-calibrated-delay-and-timing-errors)–[M30](#m30-the-complete-scientific-result) | Timing scope, the fixed-patch experiment, and the scope of all three recovery results |
 
 ## Phase I — Background and preliminaries
 
@@ -329,7 +329,9 @@ The closed and open channel concepts meet at [M29](#m29-verify-a-finite-experime
 
 **Conceptual connection.** This gives the inverse-square precision exponent at fixed elapsed time and calibrated delay, with simultaneous confidence across the candidate terms.
 
-**Canonical sources.** [Chain shot bound](../science/chain_precision.md#sample-complexity-on-chains).
+**Fixed-time application.** Revisit M20 and M24. Compare an absolute tail for a vector with a tail proportional to the mismatch between two candidates. Explain why the latter lets a fixed set of entries support every refinement round. Track the errors from freezing the exterior, rounding, simulation and sampling.
+
+**Canonical sources.** [Fixed-time refinement](../science/golden_chain.md#refinement-with-fixed-local-grids) and [Chain shot bound](../science/chain_precision.md#sample-complexity-on-chains).
 
 ### M27 One setting can have an exact alias
 
@@ -340,6 +342,8 @@ The closed and open channel concepts meet at [M29](#m29-verify-a-finite-experime
 **Prerequisites.** [M02](#m02-unitary-evolution-and-global-phase), [M09](#m09-common-history-and-a-static-target), [M12](#m12-the-complete-learning-problem), [M23](#m23-the-bounded-degree-recovery-guarantee).
 
 **Conceptual connection.** The obstruction concerns identifiability before sampling. Once the alias is separated, finite-shot precision remains a distinct requirement. On chains whose pattern includes a local $`Z`$ term at every site, simultaneous sign recovery also gives the confidence overhead in the chain upper bound.
+
+**Check the coefficient box.** Distribute the field across X, Y and Z to see an alias at either prescribed time even when every coefficient is bounded by one. [Opposite fields](../science/golden_chain.md#access-and-guarantee)
 
 **Canonical sources.** [One-setting obstruction and lower bounds](../science/chain_precision.md#one-setting-ambiguity-and-shot-lower-bounds) and [simultaneous chain recovery](../science/chain_precision.md#simultaneous-recovery-on-an-extensive-chain).
 
@@ -371,7 +375,7 @@ The closed and open channel concepts meet at [M29](#m29-verify-a-finite-experime
 
 **Central question.** What can be learned from two forward settings, and at what cost?
 
-**Understanding target.** Explain how the two records yield a late response in the calibrated graph theorem and in the noisy fixed-patch theorem. State the access and precision guarantees of each, the chain refinement, and which ambiguities either approach can resolve.
+**Understanding target.** Explain why the [static result at 1 and φ](../science/golden_chain.md) uses only forward data even though the proof uses negative times. Distinguish the fixed measurement radius from the numerical simulation radius. Then explain how the two records yield a late response in the calibrated graph theorem and in the noisy fixed-patch theorem. State the access and precision guarantees of each, the chain refinement, and which ambiguities either approach can resolve.
 
 **Prerequisites.** [M12](#m12-the-complete-learning-problem), [M23](#m23-the-bounded-degree-recovery-guarantee), [M26](#m26-inverse-square-precision-on-a-chain), [M27](#m27-one-setting-can-have-an-exact-alias), [M28](#m28-calibrated-delay-and-timing-errors), [M29](#m29-verify-a-finite-experiment).
 

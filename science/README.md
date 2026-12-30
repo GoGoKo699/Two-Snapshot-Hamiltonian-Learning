@@ -8,6 +8,7 @@ One fixed unitary snapshot can lose the scale of a coupling through phase recurr
 | [Forward overlaps and locality](overlap_and_locality.md) | Short response from two long datasets. A weighted Pauli argument controls the contribution of large connected supports. |
 | [Reconstruction](reconstruction.md) | Product-state preparation and readout, simultaneous estimation, and a stable inverse evaluated on finite connected supports. |
 | [Chain precision](chain_precision.md) | Stronger interval tails and a variance bound for the estimator on finite-range chains. |
+| [Static chain at 1 and φ](golden_chain.md) | Both durations use the same static nearest-neighbor Hamiltonian. A fixed-window inequality yields simultaneous product-shot recovery by local refinement. |
 | [Interpretation](interpretation.md) | Exact single-setting ambiguity, the shot cost of resolving an alias, and deterministic and stochastic timing errors. |
 | [Two snapshots on a noisy fixed patch](fixed_patch.md) | The shared result with Noise-Limited Hamiltonian Learning. A relative transfer matrix removes an invertible compressed prefix and unknown preparation gains. Weighted Gram equations and reciprocal entries specify what can be recovered from the remaining readout similarity. |
 | [Related work](../references/RELATED_WORK.md) | Prior learning models and the scope of the comparison. |
