@@ -1,5 +1,7 @@
 # Shot complexity and lower bounds
 
+The lower bound at the end of this page also applies to [fixed times 1 and φ](golden_chain.md). That upper bound uses a different estimator. The proof below allows an unknown common prefix and requires a small calibrated gap.
+
 ## An improved support tail on a chain
 
 Assume the qubits lie on a chain and the allowed terms have diameter at most a fixed range $`R\ge1`$ for both segments. For a fixed root, let $`w(P)`$ be the number of sites in the smallest interval containing that root and the support of $`P`$. A nonzero commutator entry corresponds to multiplication by an anticommuting term. Some site on that term remains in the support of both the old and new Pauli strings. If the term moves an interval endpoint outward, it touches a site of the old interval within $`R`$ of that endpoint. If the endpoint moves inward, the term contains the removed endpoint, and the retained site bounds the shift by $`R`$. Including both endpoints gives $`|\Delta w|\le 2R`$.
