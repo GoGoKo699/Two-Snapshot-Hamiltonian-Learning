@@ -17,3 +17,7 @@ One fixed unitary snapshot can lose the scale of a coupling through phase recurr
 For the shortest proof route, read the model, then the overlap and the reconstruction. The chain precision result uses the same protocol with a smaller truncation and an estimator that exploits the covariance of the product measurements.
 
 For the open-system setting, follow the [fixed-patch proof](fixed_patch.md). Its late evolution is generated within the measured patch. The common prefix may spread Pauli components outside it, which affects readout calibration through the measured Gram equations. The proof also treats the information lost when the late generator itself extends outside the patch.
+
+## Learning through unknown timing jitter
+
+Two forward settings on a bounded static chain still recover every coupling with order ε⁻² log(n/δ) product shots under independent draws from a common unknown law of sufficiently small bounded timing errors. [Proof](matched-jitter.md) · [Calculation](../verification/check_matched_jitter.py)

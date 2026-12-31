@@ -71,6 +71,12 @@ python3 verification/verify_golden.py
 
 The [verification account](verification/README.md) documents the chain, branching graph, finite product-shot reconstruction, timing, static chain at 1 and φ, and noisy fixed-patch examples. The written proofs establish the uniform error and resource bounds.
 
+## Learning through unknown timing jitter
+
+Two forward settings on a bounded static chain still recover every coupling with order ε⁻² log(n/δ) product shots under independent draws from a common unknown law of sufficiently small bounded timing errors.
+
+[Proof and scope](science/matched-jitter.md) · [Reproduce the calculation](verification/README.md#matched-jitter)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
