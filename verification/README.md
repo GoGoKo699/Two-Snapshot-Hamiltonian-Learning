@@ -30,3 +30,21 @@ Cutting the boundary term changes an entry by about 0.6384. Flipping its sign le
 The two target terms are `XX` and `ZI` with coefficients `(0.62, -0.42)`. They anticommute, so their squared Hamiltonian is scalar and the response is $\mathrm{sinc}(2\delta\lVert h\rVert_2)h$, where $\mathrm{sinc}(x)=\sin(x)/x$. For this pair, the correction to the identity has maximum-norm Lipschitz constant at most $4\delta^2$ on the coefficient cube. This permits the example's delay of `0.2` under an instance-specific bound.
 
 The simulation independently draws nine groups of 250,000 shots at each setting. It uses multinomial histograms with the same distribution as counts from individual shots. With seed `52301`, the returned coefficients are approximately `(0.626806, -0.411612)`, with maximum error `0.0084`. The script checks the finite example and its specified tolerance. The asymptotic resource guarantees follow from the [proofs](../science/model.md).
+
+## Matched jitter
+
+[Proof](../science/matched-jitter.md) · [Script](check_matched_jitter.py)
+
+A two-qubit simulation checks the averaged transfer identity for a skewed timing law and a deliberately changed late law. It tests the model assumption independently of the statistical bound.
+
+Run with Python 3.11 or later with NumPy and SciPy at the repository root, keeping assertions enabled.
+
+```bash
+python3 verification/check_matched_jitter.py
+```
+
+Expected output follows.
+
+```text
+Shared skewed jitter composes, changed jitter fails
+```

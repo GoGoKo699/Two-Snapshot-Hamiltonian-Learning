@@ -40,3 +40,7 @@ Indeed, the norm of the second time derivative is at most $`4J^2D^2w(w+k-1)`$. A
 ## Where the result applies
 
 Both preparation and readout use calibrated local axes. The data determine a static segment following a repeatable **unitary** prefix. Generic dissipation does not preserve the inner product used for cancellation. The known interaction graph specifies candidate couplings and allows coefficients to vanish. Fixed elapsed-time bounds can be useful without uniform resource bounds for growing times.
+
+## Learning through unknown timing jitter
+
+Two forward settings on a bounded static chain still recover every coupling with order ε⁻² log(n/δ) product shots under independent draws from a common unknown law of sufficiently small bounded timing errors. See the [derivation and assumptions](matched-jitter.md).

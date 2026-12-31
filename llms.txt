@@ -30,3 +30,8 @@
 In the calibrated short-gap theorem the two settings share a repeatable unitary prefix. The target Hamiltonian is static during the gap. The duration dependence of the graph bound and its precision exponent are separate from the inverse-square chain bound. Reconstruction concerns the listed coefficient vector rather than global channel approximation. The finite verifier illustrates the mechanism and checks the arithmetic. The uniform guarantees rest on the written proofs.
 
 In the fixed-patch extension the endpoints may have unknown, fixed and correlated noise with positive local visibilities. The late generator is wholly supported on the measured patch. Invertibility of the compressed prefix permits exact quotient cancellation, and the weighted Gram singular gap governs readout calibration. Read the fixed-patch proof for the distinct case of late terms outside the measured patch.
+
+## Learning through unknown timing jitter
+
+- [Argument and assumptions](science/matched-jitter.md) — Two forward settings on a bounded static chain still recover every coupling with order ε⁻² log(n/δ) product shots under independent draws from a common unknown law of sufficiently small bounded timing errors.
+- [Finite example](verification/check_matched_jitter.py) — A two-qubit simulation checks the averaged transfer identity for a skewed timing law and a deliberately changed late law. It tests the model assumption independently of the statistical bound.
