@@ -18,6 +18,12 @@ For the shortest proof route, read the model, then the overlap and the reconstru
 
 For the open-system setting, follow the [fixed-patch proof](fixed_patch.md). Its late evolution is generated within the measured patch. The common prefix may spread Pauli components outside it, which affects readout calibration through the measured Gram equations. The proof also treats the information lost when the late generator itself extends outside the patch.
 
+## Equal mean stop times do not calibrate two clocks
+
+Two separately centered timing laws can make distinct one-site fields exactly indistinguishable even with equal timing variances, while symmetric jitter permits recovery of a single field.
+
+[Read the argument](different-clocks.md) · [Check the example](../verification/check_different_clocks.py)
+
 ## Learning through unknown timing jitter
 
 Two forward settings on a bounded static chain still recover every coupling with order ε⁻² log(n/δ) product shots under independent draws from a common unknown law of sufficiently small bounded timing errors. [Proof](matched-jitter.md) · [Calculation](../verification/check_matched_jitter.py)

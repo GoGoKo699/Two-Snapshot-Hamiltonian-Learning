@@ -4,6 +4,14 @@
 
 **A static chain needs no short gap.** At the two prescribed times 1 and φ = (1+√5)/2, trusted product Pauli shots recover every coefficient of a known one-site and nearest-neighbor Pauli pattern in [−1,1]. The [fixed-window protocol](science/golden_chain.md) uses O(ε⁻² log(n/δ)) shots for simultaneous error ε and failure probability at most δ. Its proof combines a local response test with the balanced comparison from our sister project [Two-Lag Generator Stability](https://github.com/GoGoKo699/Two-Lag-Generator-Stability). Either time alone admits exact aliases. The constants in this construction are very large.
 
+## Equal mean stop times do not calibrate two clocks
+
+Two separately centered timing laws can make distinct one-site fields exactly indistinguishable even with equal timing variances, while symmetric jitter permits recovery of a single field.
+
+[Read the argument](science/different-clocks.md) · [Check the example](verification/check_different_clocks.py)
+
+Run `python3 verification/check_different_clocks.py` from the repository root.
+
 ## Two nearby settings with a common prefix
 
 Let $`U`$ be the shared prefix and $`V=e^{-i\delta H}`$ the target evolution over a calibrated gap. For $`\alpha_W(Q)=W^\dagger QW`$ and the normalized Hilbert–Schmidt inner product,
