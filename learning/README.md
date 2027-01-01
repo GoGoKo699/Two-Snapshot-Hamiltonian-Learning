@@ -13,3 +13,9 @@ The common educational anchor is **Ángel Rivas and Susana F. Huelga, *Open Quan
 Why is dividing two measured transfer vectors unsafe? Instead predict the later vector using a candidate short evolution before the earlier measured map.
 
 [Starting result](../science/interpretation.md) · [Solution](../science/matched-jitter.md) · [Finite example](../verification/check_matched_jitter.py)
+
+## Can two uncalibrated symmetric clocks learn an interacting chain?
+
+Compare data in the two input orders. A symmetric timing distribution makes its averaged evolution self-adjoint. A skew difference can therefore lose the unknown symmetric part without the two distributions agreeing.
+
+[Follow the argument](../science/symmetric-clocks.md) · [Check the example](../verification/check_symmetric_clocks.py)

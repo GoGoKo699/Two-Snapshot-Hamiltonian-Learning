@@ -38,3 +38,6 @@ In the fixed-patch extension the endpoints may have unknown, fixed and correlate
 
 Two separately centered timing laws can make distinct one-site fields exactly indistinguishable even with equal timing variances, while symmetric jitter permits recovery of a single field.
 https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/main/science/different-clocks.md
+
+Can two uncalibrated symmetric clocks learn an interacting chain?
+Independent small symmetric timing errors may have different unknown laws at the two stops without changing the inverse-square shot order for learning local couplings on a bounded chain. See science/symmetric-clocks.md for the assumptions and proof, learning/README.md for the intuition and verification/check_symmetric_clocks.py for the finite check.

@@ -48,3 +48,7 @@ Expected output follows.
 ```text
 Shared skewed jitter composes, changed jitter fails
 ```
+
+## Can two uncalibrated symmetric clocks learn an interacting chain?
+
+From the project root run `python3 verification/check_symmetric_clocks.py` with assertions enabled. Expect `OK` on the final line. The [derivation](../science/symmetric-clocks.md) explains the finite example and its limits.

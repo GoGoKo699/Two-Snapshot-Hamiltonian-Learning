@@ -85,6 +85,12 @@ Two forward settings on a bounded static chain still recover every coupling with
 
 [Proof and scope](science/matched-jitter.md) · [Reproduce the calculation](verification/README.md#matched-jitter)
 
+## Can two uncalibrated symmetric clocks learn an interacting chain?
+
+Independent small symmetric timing errors may have different unknown laws at the two stops without changing the inverse-square shot order for learning local couplings on a bounded chain.
+
+[Derivation](science/symmetric-clocks.md) · [Worked connection](learning/README.md) · [Finite check](verification/check_symmetric_clocks.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
