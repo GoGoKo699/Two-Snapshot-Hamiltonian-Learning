@@ -35,3 +35,6 @@ In the fixed-patch extension the endpoints may have unknown, fixed and correlate
 
 - [Argument and assumptions](science/matched-jitter.md) — Two forward settings on a bounded static chain still recover every coupling with order ε⁻² log(n/δ) product shots under independent draws from a common unknown law of sufficiently small bounded timing errors.
 - [Finite example](verification/check_matched_jitter.py) — A two-qubit simulation checks the averaged transfer identity for a skewed timing law and a deliberately changed late law. It tests the model assumption independently of the statistical bound.
+
+Two separately centered timing laws can make distinct one-site fields exactly indistinguishable even with equal timing variances, while symmetric jitter permits recovery of a single field.
+https://github.com/GoGoKo699/Two-Snapshot-Hamiltonian-Learning/blob/main/science/different-clocks.md
