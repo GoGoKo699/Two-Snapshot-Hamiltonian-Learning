@@ -27,3 +27,7 @@ Two separately centered timing laws can make distinct one-site fields exactly in
 ## Learning through unknown timing jitter
 
 Two forward settings on a bounded static chain still recover every coupling with order ε⁻² log(n/δ) product shots under independent draws from a common unknown law of sufficiently small bounded timing errors. [Proof](matched-jitter.md) · [Calculation](../verification/check_matched_jitter.py)
+
+## [Can two uncalibrated symmetric clocks learn an interacting chain?](symmetric-clocks.md)
+
+Independent small symmetric timing errors may have different unknown laws at the two stops without changing the inverse-square shot order for learning local couplings on a bounded chain.
