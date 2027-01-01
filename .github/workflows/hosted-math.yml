@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: 'c5dd0a071d7054162ea658b4af4935e4a3862043'
+      CAPTURE_REVISION: 'ea265c649f1c136ec93efd21411e91fe235c63a8'
       PROOF_PAGE: 'science/symmetric-clocks.md'
     steps:
       - name: Check out validation helper source
